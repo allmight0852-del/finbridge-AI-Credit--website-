@@ -1,0 +1,10 @@
+FinBridge Hosting Guide
+
+1. Buy Domain from GoDaddy / Namecheap
+2. Buy Hosting (Hostinger recommended)
+3. Upload all files inside public_html
+4. Create MySQL Database in Hosting Panel
+5. Import database.sql file
+6. Update config.php with hosting database details
+7. Enable SSL
+8. Your website is live
